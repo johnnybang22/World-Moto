@@ -1,0 +1,17 @@
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.vscode/
+*.sln
+*.suo
+*.exe
+*.obj
+*.pdb
+Content/
+Plugins/
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
